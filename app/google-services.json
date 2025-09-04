@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036368159331",
+    "project_id": "tailwaggers-31737",
+    "storage_bucket": "tailwaggers-31737.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036368159331:android:7fe06cb34cb8661b428e56",
+        "android_client_info": {
+          "package_name": "com.example.tailwaggers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo2tBwa_ozgcC7OWlc9yTr8n52KNmGAWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="@drawable/welcome_img"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".activities.SplashActivity">
+
+    <ImageView
+        android:layout_width="165dp"
+        android:layout_height="181dp"
+        android:src="@drawable/cat_and_dog" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tail Waggers"
+        android:textColor="@color/black"
+        android:textSize="38sp"
+        android:gravity="center"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="189dp"
+        android:layout_height="wrap_content"
+        android:text="Your Pet's Hub"
+        android:textStyle="italic"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:textAllCaps="true"
+        android:gravity="center"/>
+
+
+</LinearLayout>
